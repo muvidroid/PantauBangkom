@@ -1,0 +1,6 @@
+{
+  "name": "PantauBangkom",
+  "description": "Dashboard lokal dan paket ekstensi Chrome mandiri untuk memantau jadwal webinar SemestaBangkom dengan jadwal acak jam kerja dan notifikasi WhatsApp pribadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
